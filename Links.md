@@ -36,11 +36,18 @@
 
 ### Design
 
+#### RPG
+
 * RPG_Design_Patterns  
   http://legendaryquest.netfirms.com/books/RPG_Design_Patterns_9_13_09.pdf
 
 * GURPS Lite  
   http://www.sjgames.com/gurps/lite/3e/gurpslite.pdf
+
+#### Procedural
+
+* Medieval Demographics Made Easy  
+  http://www222.pair.com/sjohn/blueroom/demog.htm
 
 ## Code
 
