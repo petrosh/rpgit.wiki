@@ -1,3 +1,6 @@
+* TOC will be output here
+{:toc}
+
 ## Discussion
 
 * Bringing the dungeon to life  
