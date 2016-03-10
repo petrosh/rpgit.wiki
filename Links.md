@@ -1,5 +1,7 @@
 > [Home](Home) ▸ **Links**
 
+* [Discussion](#Discussion)
+
 ## Discussion
 
 * Bringing the dungeon to life  
