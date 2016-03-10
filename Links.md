@@ -1,5 +1,7 @@
 > [Home](Home) ▸ **Links**
 
+## Table of contents
+
 * [Discussion](#discussion)
 * [Theory](#theory)
   * [Wikipedia](#wikipedia)
