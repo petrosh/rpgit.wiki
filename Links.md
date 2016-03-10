@@ -42,10 +42,42 @@
 * Zoomable Circle Packing  
   https://bl.ocks.org/mbostock/7607535
 
+```json
+{
+  "name": "Node 1",
+  "children": [
+    {
+      "name": "Node 1.1",
+      "size": 20
+    },
+    {
+      "name": "Node 1.2",
+      "size": 25
+    }
+  ]
+}
+```
+
 ### Branchset
 
 * Tree of life  
   http://bl.ocks.org/petrosh/7bfb083d45d6f76755e7
+
+```json
+{
+  "name": "Node 1",
+  "branchset": [
+    {
+      "name": "Node 1.1",
+      "length": 2
+    },
+    {
+      "name": "Node 1.2",
+      "length": 2
+    }
+  ]
+}
+```
 
 ## Own
 
