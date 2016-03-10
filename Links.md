@@ -68,11 +68,6 @@
 * Tree of life  
   http://bl.ocks.org/petrosh/7bfb083d45d6f76755e7
 
-### GitHub
-
-* Raw wiki page  
-  `https://raw.githubusercontent.com/wiki/user/repo/Page.md`
-
 ```json
 {
   "name": "Node 1",
@@ -88,6 +83,11 @@
   ]
 }
 ```
+
+### GitHub
+
+* Raw wiki page  
+  `https://raw.githubusercontent.com/wiki/user/repo/Page.md`
 
 ## Own
 
