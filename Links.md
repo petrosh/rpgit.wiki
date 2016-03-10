@@ -31,10 +31,26 @@
 * mbostock/d3/wiki  
   https://github.com/mbostock/d3/wiki
 
-* json-editor  
-  https://github.com/petrosh/json-editor
+### Children
+
+* Collapsible tree  
+  http://bl.ocks.org/petrosh/2ad480e2cb996b90e9ca
+
+* Zoomable sunburst  
+  http://bl.ocks.org/kerryrodden/477c1bfb081b783f80ad
+
+* Zoomable Circle Packing  
+  https://bl.ocks.org/mbostock/7607535
+
+### Branchset
+
+* Tree of life  
+  http://bl.ocks.org/petrosh/7bfb083d45d6f76755e7
 
 ## Own
+
+* json-editor  
+  https://github.com/petrosh/json-editor
 
 * Evolution gist  
   https://gist.github.com/petrosh/cac8dcdf8338bcee217a
