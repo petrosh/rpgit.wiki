@@ -6,6 +6,8 @@
 * [Theory](#theory)
   * [Wikipedia](#wikipedia)
   * [Design](#design)
+    * [Rpg](#rpg)
+    * [Procedural](#procedural)
 * [Code](#code)
   * [d3](#d3)
     * [Children](#children)
