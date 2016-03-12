@@ -125,3 +125,14 @@
 
 * Evolution gist  
   https://gist.github.com/petrosh/cac8dcdf8338bcee217a
+
+### Settings
+
+* Vienna 1913: Hitler, Stalin, Trotsky, Freud, Jung, Tito
+  * [Joseph Stalin](https://en.wikipedia.org/wiki/Joseph_Stalin): Stavros Papadopoulos disembarked from the Krakow train at Vienna's North Terminal station
+  * [Leon Trotsky](https://en.wikipedia.org/wiki/Leon_Trotsky): dissident Russian intellectual, the editor of a radical newspaper called Pravda (Truth)
+  * [Marshal Tito](https://en.wikipedia.org/wiki/Josip_Broz_Tito): worked at the Daimler automobile factory in Wiener Neustadt
+  * [Adolf Hitler](https://en.wikipedia.org/wiki/Adolf_Hitler): 24-year-old from the north-west of Austria whose dreams of studying painting at the Vienna Academy of Fine Arts had been twice dashed and who now lodged in a doss-house in Meldermannstrasse near the Danube
+  * ![Vienna 1913-1914](http://ichef-1.bbci.co.uk/news/624/media/images/67042000/jpg/_67042455_vienna_map624.jpg)  
+* Vienna 1922: Einstein
+  * [Albert Einstein](): holds speeches in Prague and Vienna
