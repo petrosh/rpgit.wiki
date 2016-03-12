@@ -13,7 +13,7 @@
     * [Children](#children)
     * [Branchset](#branchset)
   * [GitHub](#gitHub)
-* [Own](#own)
+* [Inspiration](#inspiration)
 
 ## Discussion
 
@@ -111,7 +111,14 @@
 * Raw wiki page  
   `https://raw.githubusercontent.com/wiki/user/repo/Page.md`
 
-## Own
+## Inspirations
+
+### Books
+
+* Dungeon_series  
+  https://en.wikipedia.org/wiki/Dungeon_series
+
+### GitHub
 
 * json-editor  
   https://github.com/petrosh/json-editor
