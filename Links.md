@@ -139,10 +139,11 @@
   * [Sigmund Freud](https://en.wikipedia.org/wiki/Sigmund_Freud)
   * [Niels Bohr](https://en.wikipedia.org/wiki/Niels_Bohr)
     *1913: proposed a model in which the electrons of an atom were assumed to orbit the nucleus but could only do so in a finite set of orbits
-  * ![Vienna 1913-1914](http://ichef-1.bbci.co.uk/news/624/media/images/67042000/jpg/_67042455_vienna_map624.jpg) 
+  * [Ludwig Wittgenstein](https://en.wikipedia.org/wiki/Ludwig_Wittgenstein)
   * Vienna in 1913 was the capital of the Austro-Hungarian Empire 
   * [Albert Einstein]()
     * 1905: Albert Einstein produce the first Statistical physics analysis of Brownian motion
     * 1922: holds speeches in Prague and Vienna
+  * ![Vienna 1913-1914](http://ichef-1.bbci.co.uk/news/624/media/images/67042000/jpg/_67042455_vienna_map624.jpg) 
   * [Stefan Meyer](https://en.wikipedia.org/wiki/Stefan_Meyer_(physicist))
     * 1913: eceived the Lieben Prize in 1913 for his research on radium
