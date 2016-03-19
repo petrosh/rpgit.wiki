@@ -3,6 +3,9 @@ File: `world-setting.json`
 * **World layers**  
   Biome fractions, Manas, Weather, Political, Population and settlements
 
+* **List of landforms**  
+  (List_of_landforms)[https://en.wikipedia.org/wiki/List_of_landforms]
+
 Position
 ```json
 { "x": 0, "y": 0, "z": 0 }
