@@ -17,3 +17,7 @@
 
 * **Collaborators**  
   [Collaborators API](https://developer.github.com/v3/repos/collaborators/)
+
+* **World layers**  
+  Biome fractions, Manas, Weather, Political, Population and settlements
+
