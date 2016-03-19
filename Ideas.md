@@ -21,4 +21,7 @@
 * **Collaborators**  
   [Collaborators API](https://developer.github.com/v3/repos/collaborators/)
 
-
+* **Expansions**  
+  Loose Coupling: Provide a means for one game concept to indirectly reference another game concept
+without tying one directly to the other.  
+  For example, a game using the Level pattern could state that a player can choose to give his character one skill for every level gained.
