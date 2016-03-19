@@ -12,7 +12,7 @@
   * [d3](#d3)
     * [Children](#children)
     * [Branchset](#branchset)
-  * [GitHub](#gitHub)
+  * [GitHub](#github)
 * [Inspiration](#inspiration)
 
 ## Discussion
@@ -117,14 +117,6 @@
 
 * Dungeon_series  
   https://en.wikipedia.org/wiki/Dungeon_series
-
-### GitHub
-
-* json-editor  
-  https://github.com/petrosh/json-editor
-
-* Evolution gist  
-  https://gist.github.com/petrosh/cac8dcdf8338bcee217a
 
 ### Settings
 
