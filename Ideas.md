@@ -10,6 +10,9 @@
   Every pull request is an issue.  
   * [Comments API](https://developer.github.com/v3/issues/comments/)
   * [Pull Requests API](https://developer.github.com/v3/pulls/)
+
+* **Issues**  
+  "shared" actions for both features, like manipulating assignees, labels and milestones, are provided within the Issues API.  
   * [Issues API](https://developer.github.com/v3/issues/)
 
 * **Sea level**  
