@@ -109,7 +109,7 @@
 #### Tree
 
 * Pedigree Tree  
-  (http://bl.ocks.org/mbostock/2966094)
+  http://bl.ocks.org/mbostock/2966094
 
 ### GitHub
 
