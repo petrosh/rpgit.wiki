@@ -24,3 +24,6 @@ Technology: Transportation and weapons
 Manas: Map overlays for magic or psi
 
 Civilizations: political boundaries and religions
+
+**Sea level**  
+Level can change, mission outcomes can change geographical gauges.
