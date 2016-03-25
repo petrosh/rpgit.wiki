@@ -15,9 +15,6 @@
   "shared" actions for both features, like manipulating assignees, labels and milestones, are provided within the Issues API.  
   * [Issues API](https://developer.github.com/v3/issues/)
 
-* **Sea level**  
-  Level can change, mission outcomes can change geographical gauges.
-
 * **Collaborators**  
   [Collaborators API](https://developer.github.com/v3/repos/collaborators/)
 
