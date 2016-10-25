@@ -13,7 +13,7 @@
     * [Children](#children)
     * [Branchset](#branchset)
   * [GitHub](#github)
-* [Inspiration](#inspiration)
+* [Inspirations](#inspirations)
 
 ## Discussion
 
